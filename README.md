@@ -1,6 +1,6 @@
 # LinkedIn Account Checker API — official examples | CheckNumber
 
-This repository documents the CheckNumber LinkedIn Account Checker API integration contract using facts from the expansion manifest.
+The CheckNumber LinkedIn Account Checker API processes uploaded files asynchronously. This guide covers Number Checker, Email Checker, Email Profile Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 - Product page: https://checknumber.ai/products/linkedin
 - API base URL: `https://api.checknumber.ai`
@@ -16,6 +16,8 @@ This is a file-based asynchronous API. Submit an authorized text file, poll the 
 curl -X POST "https://api.checknumber.ai/v1/tasks" -H "X-API-Key: ${CHECKNUMBER_API_KEY}" -F "file=@examples/numbers.txt" -F "task_type=linkedin_phone"
 curl -X POST "https://api.checknumber.ai/v1/gettasks" -H "X-API-Key: ${CHECKNUMBER_API_KEY}" -F "task_id=YOUR_TASK_ID"
 ```
+
+For profile exports, map columns by header and verify them against the delivered file. The [profile API guide](https://docs.checknumber.ai/linkedin-profile-checker) and product page currently show different field lists.
 
 ## Products and limits
 

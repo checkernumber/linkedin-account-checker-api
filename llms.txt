@@ -1,5 +1,5 @@
 # CheckNumber LinkedIn Account Checker API
-> Official integration context generated from the checked API expansion manifest.
+The CheckNumber LinkedIn Account Checker API processes uploaded files asynchronously. This guide covers Number Checker, Email Checker, Email Profile Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 ## Canonical resources
 - [linkedin_phone](https://docs.checknumber.ai/linkedin-number-checker)
@@ -12,6 +12,8 @@
 - API key environment variable: `CHECKNUMBER_API_KEY`
 - Processing mode: async_bulk
 - Current prices are not embedded; use the official pricing page.
+
+Profile columns vary between the published references. Verify the actual CSV header before mapping fields.
 
 ## Products
 - `linkedin_phone`: Number Checker · input `phone` · fields: number, activated
